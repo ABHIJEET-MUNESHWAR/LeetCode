@@ -8,8 +8,8 @@
 Union-Find, Graph Theory
 
 ### 🚀 Performance
-- **Runtime:** 44 ms
-- **Memory:** 46.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
