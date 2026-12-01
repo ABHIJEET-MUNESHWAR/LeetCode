@@ -129,21 +129,22 @@
     "LeetCode_Maximum_Subarray_With_Equal_Products": true,
     "LeetCode_Stone_Removal_Game": true,
     "LeetCode_Maximum_Number_of_Items_From_Sale_I": true,
-    "LeetCode_Process_Restricted_Friend_Requests": true
+    "LeetCode_Process_Restricted_Friend_Requests": true,
+    "LeetCode_Ugly_Number_III": true
   },
-  "totalSolved": 114,
+  "totalSolved": 115,
   "difficultyCounts": {
     "easy": 23,
-    "medium": 74,
+    "medium": 75,
     "hard": 17,
     "basic": 0
   },
   "todayProblems": [
-    "Process Restricted Friend Requests"
+    "Ugly Number III"
   ],
   "currentStreak": 1,
   "todayCount": 1,
-  "lastSyncDate": "2026-11-29",
+  "lastSyncDate": "2026-12-01",
   "maxStreak": 7,
   "activityHistory": {
     "2026-07-21": 1,
@@ -197,6 +198,7 @@
     "2026-11-24": 1,
     "2026-11-26": 1,
     "2026-11-27": 1,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-12-01": 1
   }
 }
