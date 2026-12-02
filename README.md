@@ -115,3 +115,4 @@
 | 113 | [Maximum Number of Items From Sale I](./LeetCode/Medium/Maximum%20Number%20of%20Items%20From%20Sale%20I) | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | 27 Nov 2026 | 04:25 pm |
 | 114 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 08:01 pm |
 | 115 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 01 Dec 2026 | 08:00 pm |
+| 116 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 03:56 pm |
