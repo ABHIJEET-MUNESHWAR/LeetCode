@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 46 / 100 (46.0%)
+- **Completed:** 47 / 100 (47.0%)
 
 ---
 
@@ -110,7 +110,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Min Stack](./Java/Medium/155. Min Stack/)
 - [ ] Daily Temperatures
 - [ ] Top K Frequent Elements
-- [ ] Find Median from Data Stream
+- [x] [Find Median from Data Stream](./Java/Hard/295. Find Median from Data Stream/)
 - [x] [Kth Largest Element in an Array](./Java/Medium/215. Kth Largest Element in an Array/)
 - [ ] Task Scheduler
 

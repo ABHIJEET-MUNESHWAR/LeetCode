@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 63 / 150 (42.0%)
+- **Completed:** 64 / 150 (42.7%)
 
 ---
 
@@ -95,7 +95,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Kth Largest Element in an Array](./Java/Medium/215. Kth Largest Element in an Array/)
 - [ ] Task Scheduler
 - [ ] Design Twitter
-- [ ] Find Median from Data Stream
+- [x] [Find Median from Data Stream](./Java/Hard/295. Find Median from Data Stream/)
 
 ### 📂 Backtracking
 - [x] [Subsets](./Java/Medium/78. Subsets/)
