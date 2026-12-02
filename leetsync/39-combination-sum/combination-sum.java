@@ -1,5 +1,5 @@
 class Solution {
-    public void combinationSumBackTrack(int[] nums, int target, int n, int index, List<Integer> currentList,
+    public void combinationSumBackTrack(int[] nums, int n, int index, int target, List<Integer> currentList,
             List<List<Integer>> resultList) {
         if (target == 0) {
             resultList.add(new ArrayList<>(currentList));
@@ -8,18 +8,22 @@ class Solution {
         if (target < 0) {
             return;
         }
+        if (index >= n) {
+            return;
+        }
         for (int i = index; i < n; i++) {
             currentList.add(nums[i]);
-            combinationSumBackTrack(nums, target - nums[i], n, i, currentList, resultList);
+            combinationSumBackTrack(nums, n, i, target - nums[i], currentList, resultList);
             currentList.remove(currentList.size() - 1);
         }
+
     }
 
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<List<Integer>> resultList = new ArrayList<>();
         List<Integer> currentList = new ArrayList<>();
         int n = candidates.length;
-        combinationSumBackTrack(candidates, target, n, 0, currentList, resultList);
+        combinationSumBackTrack(candidates, n, 0, target, currentList, resultList);
         return resultList;
     }
 }
