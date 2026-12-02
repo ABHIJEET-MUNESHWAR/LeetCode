@@ -5,7 +5,7 @@ class Solution {
             resultList.add(new ArrayList<>(currentList));
             return;
         }
-        if (taget < 0) {
+        if (target < 0) {
             return;
         }
         if (index >= n) {
