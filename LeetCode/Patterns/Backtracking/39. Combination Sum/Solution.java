@@ -13,7 +13,7 @@ class Solution {
         }
         for (int i = index; i < n; i++) {
             currentList.add(nums[i]);
-            combinationSumBackTrack(candidates, n, i, target - nums[i], currentList, resultList);
+            combinationSumBackTrack(nums, n, i, target - nums[i], currentList, resultList);
             currentList.remove(currentList.size() - 1);
         }
 
