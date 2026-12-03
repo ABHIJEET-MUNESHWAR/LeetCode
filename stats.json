@@ -131,21 +131,22 @@
     "LeetCode_Maximum_Number_of_Items_From_Sale_I": true,
     "LeetCode_Process_Restricted_Friend_Requests": true,
     "LeetCode_Ugly_Number_III": true,
-    "LeetCode_Smallest_String_With_Swaps": true
+    "LeetCode_Smallest_String_With_Swaps": true,
+    "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true
   },
-  "totalSolved": 116,
+  "totalSolved": 117,
   "difficultyCounts": {
     "easy": 23,
     "medium": 76,
-    "hard": 17,
+    "hard": 18,
     "basic": 0
   },
   "todayProblems": [
-    "Smallest String With Swaps"
+    "Sort Items by Groups Respecting Dependencies"
   ],
-  "currentStreak": 2,
+  "currentStreak": 3,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-02",
+  "lastSyncDate": "2026-12-03",
   "maxStreak": 7,
   "activityHistory": {
     "2026-07-21": 1,
@@ -201,6 +202,7 @@
     "2026-11-27": 1,
     "2026-11-29": 1,
     "2026-12-01": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
   }
 }
