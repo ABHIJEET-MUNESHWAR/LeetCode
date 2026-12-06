@@ -132,21 +132,22 @@
     "LeetCode_Process_Restricted_Friend_Requests": true,
     "LeetCode_Ugly_Number_III": true,
     "LeetCode_Smallest_String_With_Swaps": true,
-    "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true
+    "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
+    "LeetCode_Valid_Arrangement_of_Pairs": true
   },
-  "totalSolved": 117,
+  "totalSolved": 118,
   "difficultyCounts": {
     "easy": 23,
     "medium": 76,
-    "hard": 18,
+    "hard": 19,
     "basic": 0
   },
   "todayProblems": [
-    "Sort Items by Groups Respecting Dependencies"
+    "Valid Arrangement of Pairs"
   ],
-  "currentStreak": 3,
+  "currentStreak": 1,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-03",
+  "lastSyncDate": "2026-12-06",
   "maxStreak": 7,
   "activityHistory": {
     "2026-07-21": 1,
@@ -203,6 +204,7 @@
     "2026-11-29": 1,
     "2026-12-01": 1,
     "2026-12-02": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-06": 1
   }
 }
