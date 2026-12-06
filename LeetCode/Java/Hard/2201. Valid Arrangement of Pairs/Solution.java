@@ -1,50 +1,38 @@
-
-//Approach-2 (DFS Using Recursion) - Hierholzer's Algorithm to find Euler Path
-//T.C : O(V+E) for normal DFS
-//S.C : O(V+E)
 class Solution {
-    // Adjacency list to represent the graph
-    private Map<Integer, List<Integer>> adj = new HashMap<>();
-    // List to store the Eulerian path
-    private List<Integer> eulerPath = new ArrayList<>();
-
-    // Recursive DFS function to find the Eulerian path
-    public void dfs(int node) {
-        while (adj.containsKey(node) && !adj.get(node).isEmpty()) {
-            int nextNode = adj.get(node).remove(adj.get(node).size() - 1); // Remove the edge after visiting
-            dfs(nextNode); // Recursive DFS call
-        }
-        eulerPath.add(node); // Add node to Euler path after all edges are visited
-    }
-
     public int[][] validArrangement(int[][] pairs) {
-        // Step-1: Build adjacency list and calculate in-degree & out-degree
-        Map<Integer, Integer> indegree = new HashMap<>();
-        Map<Integer, Integer> outdegree = new HashMap<>();
-        for (int[] edge : pairs) {
-            int u = edge[0];
-            int v = edge[1];
-            adj.computeIfAbsent(u, k -> new ArrayList<>()).add(v);
-            outdegree.put(u, outdegree.getOrDefault(u, 0) + 1);
-            indegree.put(v, indegree.getOrDefault(v, 0) + 1);
+        Map<Integer, List<Integer>> graph = new HashMap<>();
+        Map<Integer, Integer> degree = new HashMap<>();
+        for (int[] p : pairs) {
+            graph.computeIfAbsent(p[0], k -> new ArrayList<>()).add(p[1]);
+            degree.put(p[0], degree.getOrDefault(p[0], 0) + 1);
+            degree.put(p[1], degree.getOrDefault(p[1], 0) - 1);
         }
-        // Step-2: Find the start node of the Eulerian path
-        int startNode = pairs[0][0]; // default start node
-        for (int node : adj.keySet()) {
-            if (outdegree.getOrDefault(node, 0) - indegree.getOrDefault(node, 0) == 1) {
-                startNode = node;
+        int start = pairs[0][0];
+        for (Map.Entry<Integer, Integer> e : degree.entrySet()) {
+            if (e.getValue() == 1) {
+                start = e.getKey();
                 break;
             }
         }
-        // Step-3: Perform DFS from the start node to find the Eulerian path
-        dfs(startNode);
-        // Step-4: Build the result from the Eulerian path
-        Collections.reverse(eulerPath);
-        int[][] result = new int[eulerPath.size() - 1][2];
-        for (int i = 0; i < eulerPath.size() - 1; i++) {
-            result[i][0] = eulerPath.get(i);
-            result[i][1] = eulerPath.get(i + 1);
+        List<Integer> path = new ArrayList<>();
+        Deque<Integer> stack = new ArrayDeque<>();
+        stack.push(start);
+        while (!stack.isEmpty()) {
+            int u = stack.peek();
+            List<Integer> edges = graph.getOrDefault(u, new ArrayList<>());
+            if (!edges.isEmpty()) {
+                int v = edges.remove(edges.size() - 1);
+                stack.push(v);
+            } else {
+                path.add(stack.pop());
+            }
         }
-        return result;
+        Collections.reverse(path);
+        int[][] res = new int[path.size() - 1][2];
+        for (int i = 0; i + 1 < path.size(); i++) {
+            res[i][0] = path.get(i);
+            res[i][1] = path.get(i + 1);
+        }
+        return res;
     }
 }
