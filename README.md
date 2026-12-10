@@ -118,3 +118,4 @@
 | 116 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 03:56 pm |
 | 117 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 08:01 pm |
 | 118 | [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) | [LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | 06 Dec 2026 | 08:59 pm |
+| 119 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 05:51 pm |
