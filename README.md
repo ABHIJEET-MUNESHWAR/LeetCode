@@ -119,3 +119,4 @@
 | 117 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 08:01 pm |
 | 118 | [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) | [LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | 06 Dec 2026 | 08:59 pm |
 | 119 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 05:51 pm |
+| 120 | [Maximum Product of Three Elements After One Replacement](./LeetCode/Medium/Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | 12 Dec 2026 | 05:18 pm |
