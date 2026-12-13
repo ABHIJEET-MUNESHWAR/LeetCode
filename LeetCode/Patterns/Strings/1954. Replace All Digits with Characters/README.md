@@ -8,8 +8,8 @@
 String
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 40.6 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
