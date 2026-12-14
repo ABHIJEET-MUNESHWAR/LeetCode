@@ -136,21 +136,22 @@
     "LeetCode_Valid_Arrangement_of_Pairs": true,
     "LeetCode_Replace_Elements_in_an_Array": true,
     "LeetCode_Maximum_Product_of_Three_Elements_After_One_Replacement": true,
-    "LeetCode_Replace_All_Digits_with_Characters": true
+    "LeetCode_Replace_All_Digits_with_Characters": true,
+    "LeetCode_Count_Fertile_Pyramids_in_a_Land": true
   },
-  "totalSolved": 121,
+  "totalSolved": 122,
   "difficultyCounts": {
     "easy": 24,
     "medium": 78,
-    "hard": 19,
+    "hard": 20,
     "basic": 0
   },
   "todayProblems": [
-    "Replace All Digits with Characters"
+    "Count Fertile Pyramids in a Land"
   ],
-  "currentStreak": 2,
+  "currentStreak": 3,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-13",
+  "lastSyncDate": "2026-12-14",
   "maxStreak": 7,
   "activityHistory": {
     "2026-07-21": 1,
@@ -211,6 +212,7 @@
     "2026-12-06": 1,
     "2026-12-10": 1,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   }
 }
