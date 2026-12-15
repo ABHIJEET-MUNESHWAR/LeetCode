@@ -137,21 +137,22 @@
     "LeetCode_Replace_Elements_in_an_Array": true,
     "LeetCode_Maximum_Product_of_Three_Elements_After_One_Replacement": true,
     "LeetCode_Replace_All_Digits_with_Characters": true,
-    "LeetCode_Count_Fertile_Pyramids_in_a_Land": true
+    "LeetCode_Count_Fertile_Pyramids_in_a_Land": true,
+    "LeetCode_Find_All_Groups_of_Farmland": true
   },
-  "totalSolved": 122,
+  "totalSolved": 123,
   "difficultyCounts": {
     "easy": 24,
-    "medium": 78,
+    "medium": 79,
     "hard": 20,
     "basic": 0
   },
   "todayProblems": [
-    "Count Fertile Pyramids in a Land"
+    "Find All Groups of Farmland"
   ],
-  "currentStreak": 3,
+  "currentStreak": 4,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-14",
+  "lastSyncDate": "2026-12-15",
   "maxStreak": 7,
   "activityHistory": {
     "2026-07-21": 1,
@@ -213,6 +214,7 @@
     "2026-12-10": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   }
 }
