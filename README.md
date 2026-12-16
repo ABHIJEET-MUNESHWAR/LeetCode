@@ -123,3 +123,4 @@
 | 121 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 06:56 pm |
 | 122 | [Count Fertile Pyramids in a Land](./LeetCode/Hard/Count%20Fertile%20Pyramids%20in%20a%20Land) | [LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | 14 Dec 2026 | 05:55 pm |
 | 123 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 02:47 pm |
+| 124 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 16 Dec 2026 | 05:29 pm |
