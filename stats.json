@@ -139,21 +139,22 @@
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "LeetCode_Count_Fertile_Pyramids_in_a_Land": true,
     "LeetCode_Find_All_Groups_of_Farmland": true,
-    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true
+    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
+    "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true
   },
-  "totalSolved": 124,
+  "totalSolved": 125,
   "difficultyCounts": {
     "easy": 24,
-    "medium": 80,
+    "medium": 81,
     "hard": 20,
     "basic": 0
   },
   "todayProblems": [
-    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
+    "Longest Arithmetic Sequence After Changing At Most One Element"
   ],
-  "currentStreak": 5,
+  "currentStreak": 6,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-16",
+  "lastSyncDate": "2026-12-17",
   "maxStreak": 7,
   "activityHistory": {
     "2026-07-21": 1,
@@ -217,6 +218,7 @@
     "2026-12-13": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 1
   }
 }
