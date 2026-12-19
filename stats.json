@@ -141,22 +141,23 @@
     "LeetCode_Find_All_Groups_of_Farmland": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
     "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true,
-    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true
+    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
   },
-  "totalSolved": 126,
+  "totalSolved": 127,
   "difficultyCounts": {
-    "easy": 24,
+    "easy": 25,
     "medium": 81,
     "hard": 21,
     "basic": 0
   },
   "todayProblems": [
-    "Minimum Cost to Divide Array Into Subarrays"
+    "Check If String Is a Prefix of Array"
   ],
-  "currentStreak": 7,
+  "currentStreak": 8,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-18",
-  "maxStreak": 7,
+  "lastSyncDate": "2026-12-19",
+  "maxStreak": 8,
   "activityHistory": {
     "2026-07-21": 1,
     "2026-09-04": 3,
@@ -221,6 +222,7 @@
     "2026-12-15": 1,
     "2026-12-16": 1,
     "2026-12-17": 1,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1
   }
 }
