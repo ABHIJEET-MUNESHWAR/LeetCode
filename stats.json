@@ -142,21 +142,22 @@
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
     "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true,
     "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
-    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
+    "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true
   },
-  "totalSolved": 127,
+  "totalSolved": 128,
   "difficultyCounts": {
     "easy": 25,
     "medium": 81,
-    "hard": 21,
+    "hard": 22,
     "basic": 0
   },
   "todayProblems": [
-    "Check If String Is a Prefix of Array"
+    "Check if an Original String Exists Given Two Encoded Strings"
   ],
-  "currentStreak": 8,
+  "currentStreak": 1,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-19",
+  "lastSyncDate": "2026-12-21",
   "maxStreak": 8,
   "activityHistory": {
     "2026-07-21": 1,
@@ -223,6 +224,7 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-21": 1
   }
 }
